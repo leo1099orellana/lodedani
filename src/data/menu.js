@@ -14,7 +14,7 @@ export const menu = [
       { name: 'Huevo', price: '$15.000' },
       { name: 'Napolitana', price: '$16.000' },
       { name: 'Fugazzeta', price: '$16.000' },
-      { name: 'Especialidad de la casa', price: '$16.500' },
+      { name: 'Pizza de la casa', price: '$17.000' },
       { name: 'Especial', price: '$17.000' },
       { name: 'Jamón y tomate', price: '$17.000' },
       { name: 'Jamón, morrón y huevo', price: '$19.000' },
@@ -89,8 +89,8 @@ export const menu = [
     note: '',
     items: [
       { name: 'Lechuga y tomate', price: '$8.000' },
-      { name: 'Lechuga, tomate, jamón y queso', price: '$8.500' },
-      { name: 'Lechuga, tomate, jamón, queso y huevo', price: '$9.000' },
+      { name: 'Lechuga, tomate, jamón y queso', price: '$9.000' },
+      { name: 'Lechuga, tomate, jamón, queso y huevo', price: '$10.000' },
       { name: 'Cheddar y panceta', price: '$9.000' },
       { name: 'Adicional de carne', price: '$3.000' },
     ],
@@ -101,6 +101,7 @@ export const menu = [
     note: 'Con fritas, puré o ensalada',
     items: [
       { name: 'Bife de cerdo', price: '$13.000' },
+      { name: 'Bifes de cerdo con huevo', price: '$14.000' },
       { name: 'Pollo a la plancha', price: '$15.000' },
     ],
   },
