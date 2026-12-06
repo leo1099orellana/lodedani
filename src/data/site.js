@@ -4,7 +4,7 @@
 export const site = {
   brand: 'Lo de Dani',
   tagline: 'Casa de comidas · Delivery',
-  domain: 'https://lodedani.vercel.app', // Cambiar por el dominio propio cuando se compre
+  domain: 'https://www.lodedanicomidas.com.ar',
   locality: 'Gutiérrez, Berazategui',
   address: {
     street: 'Camino Real Norte 1824',

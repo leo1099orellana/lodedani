@@ -16,5 +16,13 @@
       "source": "/(.*).html",
       "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "lodedani.vercel.app" }],
+      "destination": "https://www.lodedanicomidas.com.ar/$1",
+      "permanent": true
+    }
   ]
 }

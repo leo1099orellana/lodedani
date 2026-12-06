@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lodedani.vercel.app/sitemap.xml
+Sitemap: https://www.lodedanicomidas.com.ar/sitemap.xml
