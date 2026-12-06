@@ -19,7 +19,7 @@ export const site = {
   instagramUrl: 'https://www.instagram.com/lodedani_casadecomidas',
   facebookUrl: '', // pendiente — crear página de Facebook
   schedule: {
-    days: 'Martes a domingo',
+    days: 'Lunes a lunes',
     hours: '12 a 15 h y 20 a 00 h',
   },
   deliveryAreas: ['Juan María Gutiérrez', 'El Carmen', 'El Mirador'],
@@ -28,7 +28,7 @@ export const site = {
   seo: {
     title: 'Lo de Dani | Casa de comidas y delivery en J. M. Gutiérrez',
     description:
-      'Pizzas, milanesas, empanadas y tartas con delivery en J. M. Gutiérrez, El Carmen y El Mirador. Pedí por WhatsApp. Martes a domingo.',
+      'Pizzas, milanesas, empanadas y tartas con delivery en J. M. Gutiérrez, El Carmen y El Mirador. Pedí por WhatsApp. Lunes a lunes.',
     keywords: [
       'delivery de comida casera en Juan María Gutiérrez',
       'pizza napolitana a domicilio en El Carmen',
